@@ -4,21 +4,8 @@ The ExternalMedia library was initially developed by Francesco Casella and Chris
 
 The library currently implements the Modelica.Media.Interfaces.PartialTwoPhase medium interface for pure fluids with one or two phases, e.g., refrigerants, organic fluids for ORC systems, supercritical CO2, cryogenic He and H2, etc. Support for single-phase mixtures was never implemented, because the Modelica.Media library already contains excellent ideal gas mixture models, that cover most application needs. However, the library could be extended to also support these medium models, if there are interesting use cases. Conversely, ExternalMedia will never be able to cover multi-phase mixtures, because that's beyond the scope of Modelica.Media. If you are interested in modelling these fluids, please contact [francesco.casella@polimi.it](mailto://francesco.casella@polimi.it) to discuss further options.
 
-The development of ExternalMedia was stopped for a while, but is now being resumed. Previously the https://github.com/modelica/ExternalMedia project was just a clone of the old SVN repository maintained by the Modelica association, now the development is carried out directly from here. Please refer to this website for all information, updates and latest releases. You may also contribute via pull requests (that would be best) or directly by asking [francesco.casella@polimi.it](mailto://francesco.casella@polimi.it) to have permission to push into the repository. Other existing repositories such as https://github.com/CoolProp/ExternalMedia will be adapted or phased out as soon as we have a stable release.
+The development of ExternalMedia was stopped for a while, but is now being resumed. Previously the https://github.com/modelica/ExternalMedia project was just a clone of the old SVN repository maintained by the Modelica association, now the development is carried out directly from here. Please refer to this website for all information, updates and latest releases. You may also contribute via pull requests (that would be best) or directly by asking [francesco.casella@polimi.it](mailto://francesco.casella@polimi.it) to have permission to push into the repository.
 
-The workplan is the following:
+The latest action plan is discussed in issue #4.
 
-- update the C interface so that DLLs can be used instead of statically
-  linked libraries; this will simplify the development by reducing the
-  number of binaries that need to be compiled
-
-- interface to the CoolProp library via a DLL, so that one can update
-  CoolProp independently of ExternalMedia (as long as the interfaces
-  are not changed, which doesn't happen often). Currently the CoolProp
-  source code is compiled together with ExternalMedia code, which is
-  not a very flexible solution
-
-- make sure that the library works on Windows and Linux, 32 and 64 bits,
-  at least using Dymola and OpenModelica
-
-If you want to help contributing to the software development, please write to [francesco.casella@polimi.it](mailto://francesco.casella@polimi.it) ASAP - my C/C++ programming skills are a bit rusty and there is great need of young manpower. It would also be nice if you could volunteer for testing and/or porting of the library onto your specific environment of interest (i.e., combination of operating system and Modelica tool).
+If you want to help contributing to the software development, you are welcome to join this GitHub project; you can also write to [francesco.casella@polimi.it](mailto://francesco.casella@polimi.it). Contribution are welcome both in terms of code developments and of testing.

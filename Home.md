@@ -6,6 +6,6 @@ The library currently implements the Modelica.Media.Interfaces.PartialTwoPhase m
 
 The development of ExternalMedia was stopped for a while, but is now being resumed. Previously the https://github.com/modelica/ExternalMedia project was just a clone of the old SVN repository maintained by the Modelica association, now the development is carried out directly from here. Please refer to this website for all information, updates and latest releases. You may also contribute via pull requests (that would be best) or directly by asking [francesco.casella@polimi.it](mailto://francesco.casella@polimi.it) to have permission to push into the repository.
 
-The latest action plan is discussed in issue #4.
+The latest action plan is discussed in [issue #4](https://github.com/modelica/ExternalMedia/issues/4).
 
 If you want to help contributing to the software development, you are welcome to join this GitHub project; you can also write to [francesco.casella@polimi.it](mailto://francesco.casella@polimi.it). Contribution are welcome both in terms of code developments and of testing.
